@@ -1,0 +1,38 @@
+<!-- filepath: frontend/index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Library Management System</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Library Management System</h1>
+    <form id="bookForm">
+      <label for="title">Book Title:</label>
+      <input type="text" id="title" required placeholder="Enter book title">
+      <label for="author">Author:</label>
+      <input type="text" id="author" required placeholder="Enter author name">
+      <label for="category">Category:</label>
+      <input type="text" id="category" required placeholder="Enter category">
+      <label for="publishedYear">Published Year:</label>
+      <input type="number" id="publishedYear" required placeholder="Enter published year">
+      <label for="availableCopies">Available Copies:</label>
+      <input type="number" id="availableCopies" required placeholder="Enter available copies">
+      <button type="submit">Add Book</button>
+    </form>
+    <div class="filters">
+      <button id="loadBooksBtn">Load All Books</button>
+      <input type="text" id="filterCategory" placeholder="Filter by category">
+      <button id="filterByCategoryBtn">Filter by Category</button>
+      <button id="filterByYearBtn">Books After 2015</button>
+    </div>
+    <div id="loading" class="hidden">Loading...</div>
+    <div id="error" class="hidden"></div>
+    <div id="booksContainer" class="books-grid"></div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
